@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Assignment 5 - Restaurants</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header>
+    <h1>Restaurant App - Amar Kathayat</h1>
+  </header>
+
+  <main>
+    <p id="restaurantsMessage">Loading restaurants...</p>
+    <ul id="restaurantsList"></ul>
+  </main>
+
+  <div id="modalOverlay" class="overlay hidden">
+    <div class="modal">
+      <button id="modalClose" class="closeButton">X</button>
+      <h2 id="modalRestaurantName"></h2>
+      <p id="modalRestaurantAddress"></p>
+      <h3>Today's menu</h3>
+      <p id="menuMessage"></p>
+      <ul id="menuList"></ul>
+    </div>
+  </div>
+
+  <script src="main5.js"></script>
+</body>
+</html>
